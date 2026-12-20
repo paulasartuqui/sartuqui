@@ -1304,3 +1304,12 @@ section {
   margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border);
   font-size: 13px; color: var(--muted); line-height: 1.6; text-align: center;
 }
+
+/* ABOUT PHOTO WITH TRANSPARENT BACKGROUND */
+.about-photo.cutout {
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+  background: radial-gradient(ellipse 70% 60% at 50% 55%, var(--latte) 0%, rgba(235,221,201,0) 72%);
+}
+.about-photo.cutout img { object-fit: contain; object-position: bottom center; }
