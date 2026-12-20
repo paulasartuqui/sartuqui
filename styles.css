@@ -1305,3 +1305,29 @@ section {
   font-size: 13px; color: var(--muted); line-height: 1.6; text-align: center;
 }
 
+
+/* QUOTE INSTEAD OF PRICES */
+.service-quote {
+  margin-top: auto; padding-top: 1.25rem; border-top: 1px solid var(--border);
+  font-size: 14px; font-weight: 500; color: var(--brown); text-decoration: none;
+  display: inline-flex; align-items: center; gap: 6px; transition: color 0.2s ease;
+}
+.service-quote:hover { color: var(--brown-hover); }
+.quote-box {
+  margin-top: 3rem; padding: 2rem 2.25rem; background: var(--latte);
+  border: 1px solid var(--latte-line); border-radius: 20px;
+}
+.quote-box h3 { font-family: 'DM Serif Display', serif; font-size: 24px; color: var(--ink); margin-bottom: 1.25rem; }
+.quote-steps { list-style: none; counter-reset: q; display: grid; gap: 1rem; margin-bottom: 1.75rem; }
+.quote-steps li {
+  counter-increment: q; position: relative; padding-left: 2.5rem;
+  font-size: 15px; color: var(--ink-soft); line-height: 1.65;
+}
+.quote-steps li::before {
+  content: counter(q); position: absolute; left: 0; top: 0;
+  width: 1.75rem; height: 1.75rem; border-radius: 50%; background: var(--white);
+  color: var(--accent-deep); font-weight: 600; font-size: 13px;
+  display: flex; align-items: center; justify-content: center;
+}
+.quote-steps strong { color: var(--ink); font-weight: 600; }
+@media (max-width: 640px) { .quote-box { padding: 1.5rem 1.25rem; } }
