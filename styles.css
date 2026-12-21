@@ -525,7 +525,8 @@ nav .container {
 }
 .hero-photo {
   width: 280px;
-  height: 340px;
+  aspect-ratio: 3/4;
+  height: auto;
   border-radius: var(--radius);
   overflow: hidden;
   position: relative;
@@ -535,7 +536,7 @@ nav .container {
   .hero-photo {
     width: 100%;
     max-width: 360px;
-    height: 430px;
+    height: auto;
   }
 }
 .hero-photo img {
