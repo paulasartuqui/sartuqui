@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="8" fill="#1A1814"/>
-  <text x="16" y="22" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#B8864E" text-anchor="middle" letter-spacing="-0.5">PS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="28" fill="#EBDDC9"/>
+  <path d="M 48 24 A 38 38 0 0 0 48 96" fill="none" stroke="#8B6547" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 72 24 A 38 38 0 0 1 72 96" fill="none" stroke="#8E5F33" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="60" cy="60" r="11" fill="#3B2C21"/>
 </svg>

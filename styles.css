@@ -356,25 +356,17 @@ nav .container {
   text-decoration: none;
 }
 .nav-logo {
-  width: 36px;
-  height: 36px;
-  background: var(--brown);
-  border-radius: 10px;
+  width: 40px;
+  height: 40px;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  transition: background 0.3s ease;
+  transition: transform 0.3s ease;
 }
+.nav-logo svg { display: block; }
 .nav-name:hover .nav-logo {
-  background: var(--accent);
-}
-.nav-logo-text {
-  font-family: 'DM Serif Display', serif;
-  font-size: 18px;
-  color: var(--white);
-  line-height: 1;
-  letter-spacing: -0.03em;
+  transform: rotate(-8deg);
 }
 .nav-brand-text {
   font-family: 'DM Serif Display', serif;
